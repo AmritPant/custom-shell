@@ -10,16 +10,11 @@ int main(int argc, char *argv[]) {
 
 
   // Taking User Commands
-  char command;
-  char *c; 
-  c = &command;
-  scanf("%s", &*c);
-
+  char command[100];
+  scanf("%s", command);
 
   // Print the Error Commands
-  if(1) {
-    printf("%s: command not found \n", &*c);
-  }
+  printf("%s: command not found \n", command);
 
   return 0;
 }
