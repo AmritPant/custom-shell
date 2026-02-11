@@ -18,7 +18,7 @@ int main(int argc, char *argv[]) {
 
   // Print the Error Commands
   if(1) {
-    printf("Error: Invalid Command");
+    printf("invalid_blueberry_command: command not found");
   }
 
   return 0;
