@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include<string.h>
 
 int main(int argc, char *argv[]) {
   // Flush after every printf
@@ -13,14 +14,17 @@ int main(int argc, char *argv[]) {
   char command[100];
 
   // Print the Error Commands
-  scanf("%s", command);
-  printf("%s: command not found \n", command);
+  int command_count=0;
 
-
-  while (1) {
+  while (strcmp(command, "exit") != 0 ) {
+  if(command_count != 0 )  {
   printf("$ ");
+  }
   scanf("%s", command);
-  printf("%s: command not found \n", command);
+  if(strcmp(command, "exit") != 0) { 
+  printf("%s: command not found \n", command); 
+  }
+  command_count++;
   }
 
   return 0;
