@@ -16,5 +16,8 @@ int main(int argc, char *argv[]) {
   // Print the Error Commands
   printf("%s: command not found \n", command);
 
+  printf("$ ");
+  scanf("%s", command);
+
   return 0;
 }
