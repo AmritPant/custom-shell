@@ -8,5 +8,18 @@ int main(int argc, char *argv[]) {
   // TODO: Uncomment the code below to pass the first stage
   printf("$ ");
 
+
+  // Taking User Commands
+  char command;
+  char *c; 
+  c = &command;
+  scanf("%s", &*c);
+
+
+  // Print the Error Commands
+  if(1) {
+    printf("Error: Invalid Command");
+  }
+
   return 0;
 }
