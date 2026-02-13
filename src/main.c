@@ -31,7 +31,6 @@ int main(int argc, char *argv[]) {
   
 
   // Echo word
-  int info[10];
   char echo[5];
   strncpy(echo, command, 4);
   echo[4] = '\0';
@@ -45,18 +44,22 @@ int main(int argc, char *argv[]) {
   }
   
   // Check for Exit
-  if(strcmp(command, "exit\n") != 0  ) {   
-    is_command_invalid = 0;
+  if(strcmp(command, "exit\n") == 0  ) {   
+    return 0;
   }
  
   // Check for just enter
-  if(strcmp(command, "\n") != 0) {
+  if(strcmp(command, "\n") == 0) {
     is_command_invalid = 0;
   }
 
-  if (is_command_invalid) {
+
+  if (is_command_invalid == 1) {
+      command[strcspn(command, "\n")] = '\0';
      printf("%s: command not found \n", command);  
   }
+
+  is_command_invalid = 1;
 
 }
   return 0;
