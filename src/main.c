@@ -34,6 +34,7 @@ int main(int argc, char *argv[]) {
   int info[10];
   char echo[5];
   strncpy(echo, command, 4);
+  echo[4] = '\0';
   
 
   if (strcmp(echo ,"echo") == 0 ) { 
